@@ -1,0 +1,27 @@
+
+#site-header {
+    text-align: center;
+    padding: 20px;
+}
+
+
+.animal-card {
+    border: 1px solid black;
+    padding: 20px;
+    margin: 20px;
+}
+
+
+.animal-card p {
+    font-size: 18px;
+}
+
+
+main > article {
+    background-color: lightgray;
+}
+
+
+h2 + img {
+    width: 250px;
+}
